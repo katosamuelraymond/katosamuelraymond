@@ -147,7 +147,7 @@ Learned full-stack development by building real projects and contributing to ope
 
 ## Recent Activity
 <!--START_SECTION:activity-->
-- No recent public activity
+- Opened a pull request in [`Get-Concord-AI/concord-mcp`](https://github.com/Get-Concord-AI/concord-mcp)
 <!--END_SECTION:activity-->
 
 ## Recently Active Repositories
