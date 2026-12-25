@@ -23,6 +23,19 @@ With a strong foundation in both frontend and backend engineering, I take ideas 
 
 <br/>
 
+## Selected Work from Private Repositories
+
+These projects cover education, insurance, finance, distribution, and event operations. The source repositories are private.
+
+| Project | What I built | Stack |
+|---|---|---|
+| **SchoolOS** | Multi-tenant school management platform with staff portals, assessment workflows, and report cards. I built the web interface and API, with tenant data isolation and role-based permissions. | Next.js, NestJS, TypeScript, PostgreSQL, Prisma, Redis |
+| **Tica Property Management ERP** | Property management workflows for rent billing, arrears, payment allocation, and owner statements. I built the backend services, audit history, and deployment pipeline. | NestJS, Next.js, PostgreSQL, Prisma, Docker Compose |
+| **Insurance Finance and HR System** | Internal software for finance, HR, and payroll operations. I supported development and maintenance of reporting, user access, and data validation. | Web application, relational database, access control |
+| **Gold S&L** | Cross-platform savings and loan management system with a Flutter mobile app and a Laravel API. | Flutter, Dart, Laravel |
+| **Offline Distribution ERP** | Distribution system that combines double-entry accounting, FIFO inventory, and delivery operations with an offline workflow. | PHP 8, MySQL |
+| **Event Accreditation and Registration** | Helped improve accreditation, registration, and attendance workflows for an events team. | Web application, user access administration |
+
 ## What I Offer
 
 <table>
@@ -112,8 +125,6 @@ Learned full-stack development by building real projects and contributing to ope
 | **E-Learning Platform** | LMS — course creation, online exams, assignment submission, performance tracking | Laravel · MySQL · Tailwind | [Code](https://github.com/katosamuelraymond/elearning-platform) |
 | **Desishub Candidate Platform** | Candidate management platform tracking applicants through the hiring pipeline | Laravel · MySQL · Blade | [Code](https://github.com/katosamuelraymond/Desishub-Candidate-Platform) |
 | **E-Commerce Platform** | Product listings, cart, wishlist, and full admin inventory — vanilla PHP | PHP · MySQL · JavaScript | [Code](https://github.com/katosamuelraymond/e-commerce) |
-
-<sub>Currently also building a multi-tenant school-management platform (private, pre-launch) — tenant isolation, row-level security, and onboarding are the hard parts I'm solving there.</sub>
 
 <br/>
 
