@@ -25,16 +25,50 @@ With a strong foundation in both frontend and backend engineering, I take ideas 
 
 ## Selected Work from Private Repositories
 
-These projects cover education, insurance, finance, distribution, and event operations. The source repositories are private.
+### SchoolOS
 
-| Project | What I built | Stack |
-|---|---|---|
-| **SchoolOS** | Multi-tenant school management platform with staff portals, assessment workflows, and report cards. I built the web interface and API, with tenant data isolation and role-based permissions. | Next.js, NestJS, TypeScript, PostgreSQL, Prisma, Redis |
-| **Tica Property Management ERP** | Property management workflows for rent billing, arrears, payment allocation, and owner statements. I built the backend services, audit history, and deployment pipeline. | NestJS, Next.js, PostgreSQL, Prisma, Docker Compose |
-| **Insurance Finance and HR System** | Internal software for finance, HR, and payroll operations. I supported development and maintenance of reporting, user access, and data validation. | Web application, relational database, access control |
-| **Gold S&L** | Cross-platform savings and loan management system with a Flutter mobile app and a Laravel API. | Flutter, Dart, Laravel |
-| **Offline Distribution ERP** | Distribution system that combines double-entry accounting, FIFO inventory, and delivery operations with an offline workflow. | PHP 8, MySQL |
-| **Event Accreditation and Registration** | Helped improve accreditation, registration, and attendance workflows for an events team. | Web application, user access administration |
+Multi-tenant school management platform with staff portals, role-based access, assessments, and published report cards. I built the web interface and API, including tenant data isolation and background processing.
+
+- **Frontend:** Next.js, React, TypeScript, Tailwind CSS, TanStack Query, React Hook Form, Zod, Tiptap, Konva, and Framer Motion.
+- **Backend and data:** Node.js, NestJS, Express, Swagger/OpenAPI, PostgreSQL, Prisma, Redis, and BullMQ. JWT and Argon2 for authentication, AWS SDK for S3 uploads, and Nodemailer for email.
+- **Build, deployment and testing:** pnpm, Turborepo, Docker Compose, Traefik, GitHub Actions, Jest, Supertest, and Playwright.
+
+### Tica Property Management ERP
+
+I built backend services for rent billing, arrears, payment allocation, owner statements, and audit history, and configured the deployment pipeline.
+
+- **Frontend:** Next.js, React, TypeScript, Tailwind CSS, Zustand, Axios, React Hook Form, and Zod.
+- **Backend and data:** Node.js, NestJS, REST, PostgreSQL, Prisma, scheduled jobs with NestJS Schedule, JWT and Passport, bcrypt, and Nodemailer.
+- **Build, deployment and testing:** Docker Compose, Nginx, GitHub Actions, Jest, and Supertest.
+
+### Insurance Finance and HR
+
+Internal finance, HR, and payroll software. I supported reporting, user-access management, and data validation across the systems.
+
+- **Finance and payroll app:** Next.js, React, TypeScript, Tailwind CSS, MySQL with mysql2, Zod, JWT, bcryptjs, jsPDF, JsBarcode, and GitHub Actions.
+- **Internal HR app:** PHP, Composer, Tailwind CSS, PHPMailer, Docker, and Docker Compose.
+
+### Gold S&L
+
+Cross-platform savings and loan management system with a Flutter mobile app and a Laravel API.
+
+- **Mobile:** Flutter, Dart, Provider, HTTP, SharedPreferences, and Flutter Test.
+- **Backend and data:** PHP, Laravel, REST, Laravel Sanctum, MySQL and SQLite.
+- **Build, deployment and testing:** Vite, Tailwind CSS, Docker, Laravel Pint, and PHPUnit.
+
+### Offline Distribution ERP
+
+Distribution system that combines offline workflows, double-entry accounting, FIFO inventory, and delivery operations.
+
+- **Application and data:** PHP 8, MySQL with InnoDB, and SQL for the transactional accounting and inventory data model.
+
+### Event Accreditation and Registration
+
+Helped improve accreditation, registration, and attendance workflows for an events team.
+
+- **Operations app:** Next.js, React, TypeScript, Tailwind CSS, PostgreSQL, Drizzle ORM, Zod, JWT, bcryptjs, ExcelJS, Google APIs, and Web Push.
+- **Attendance app:** Next.js, React, TypeScript, Tailwind CSS, shadcn/ui, Auth.js, PostgreSQL, Prisma, QR generation and scanning, XLSX, and Resend.
+- **Build and deployment:** Docker, Docker Compose, and GitHub Actions.
 
 ## What I Offer
 
@@ -112,19 +146,19 @@ Learned full-stack development by building real projects and contributing to ope
 
 | Project | What it is | Stack | Links |
 |---|---|---|---|
-| **Creative Cube** | Full-stack SaaS furniture e-commerce — server components, Prisma migrations, Cloudinary media, automated CI/CD | Next.js · TypeScript · Prisma · PostgreSQL · Docker | [Code](https://github.com/katosamuelraymond/creative-cube-next) · [Live](https://next.conquerer.org/) |
-| **School System** | Enterprise school management & ERP — academics, finance, staff, RBAC for admins/teachers/students/parents | Laravel · MySQL · Blade · RBAC | [Code](https://github.com/katosamuelraymond/school-system) |
-| **POS System** | Enterprise POS & ERP — multi-branch, real-time inventory, financial reporting, fine-grained role-based access | Laravel · React · MySQL · Sanctum · Spatie Permissions | [Live](https://pos-staging.conquerer.org/) <sub>(private repo)</sub> |
-| **Edusoko** | Education marketplace mobile app connecting students, tutors, and institutions — booking and in-app messaging | Flutter · Dart | [Code](https://github.com/katosamuelraymond/edusoko-app) |
-| **AgroLink** | Offline-first mobile app connecting farmers, buyers, and transporters in low-connectivity rural Uganda | Flutter · Dart · Hive | [Code](https://github.com/katosamuelraymond/agrolink) |
-| **Fintrack** | Cross-platform personal finance manager — budgets, visual analytics, real-time multi-device sync | Flutter · Dart · Supabase · PostgreSQL | [Code](https://github.com/katosamuelraymond/Fintrack) |
-| **Hermus Global Hauls** | Logistics & haulage mobile app — shipment tracking, booking, delivery management | Flutter · Dart | [Code](https://github.com/katosamuelraymond/Hermus-Global-Hauls) |
-| **Savings SACCO** | SACCO platform — member registration, savings, loans, repayment schedules, automated statements | Laravel · MySQL · RBAC | [Code](https://github.com/katosamuelraymond/savings-sacco) |
-| **Capital Investment Club** | Financial management system for investment clubs — contributions, dividends, reporting | Laravel · MySQL · Blade | [Code](https://github.com/katosamuelraymond/saving-sacco) |
-| **Zila Insurance** | Corporate CMS — non-technical staff manage pages/articles independently, SPA experience | Laravel 11 · React · Inertia.js | [Live](https://zimltd.com/) <sub>(private repo)</sub> |
-| **E-Learning Platform** | LMS — course creation, online exams, assignment submission, performance tracking | Laravel · MySQL · Tailwind | [Code](https://github.com/katosamuelraymond/elearning-platform) |
-| **Desishub Candidate Platform** | Candidate management platform tracking applicants through the hiring pipeline | Laravel · MySQL · Blade | [Code](https://github.com/katosamuelraymond/Desishub-Candidate-Platform) |
-| **E-Commerce Platform** | Product listings, cart, wishlist, and full admin inventory — vanilla PHP | PHP · MySQL · JavaScript | [Code](https://github.com/katosamuelraymond/e-commerce) |
+| **Creative Cube** | Full-stack SaaS furniture e-commerce — server components, Prisma migrations, Cloudinary media, automated CI/CD | Next.js · React · TypeScript · Tailwind CSS · Prisma · PostgreSQL · Zod · Cloudinary · JWT · Docker Compose · GitHub Actions | [Code](https://github.com/katosamuelraymond/creative-cube-next) · [Live](https://next.conquerer.org/) |
+| **School System** | Enterprise school management & ERP — academics, finance, staff, RBAC for admins/teachers/students/parents | PHP · Laravel · Blade · Tailwind CSS · Vite · MySQL · Docker Compose · GitHub Actions · PHPUnit | [Code](https://github.com/katosamuelraymond/school-system) |
+| **POS System** | Enterprise POS & ERP — multi-branch, real-time inventory, financial reporting, fine-grained role-based access | React · Vite · Tailwind CSS · TanStack Query · Zustand · IndexedDB · Workbox · Laravel · MySQL · Sanctum · Spatie Permissions and Activitylog · Echo/Pusher · Docker Compose · Nginx · GitHub Actions · Playwright · PHPUnit | [Live](https://pos-staging.conquerer.org/) <sub>(private repo)</sub> |
+| **Edusoko** | Education marketplace mobile app connecting students, tutors, and institutions — booking and in-app messaging | Flutter · Dart · Riverpod · GoRouter · Supabase · SharedPreferences · Flutter Test | [Code](https://github.com/katosamuelraymond/edusoko-app) |
+| **AgroLink** | Offline-first mobile app connecting farmers, buyers, and transporters in low-connectivity rural Uganda | Flutter · Dart · Hive · SharedPreferences · Flutter Test | [Code](https://github.com/katosamuelraymond/agrolink) |
+| **Fintrack** | Cross-platform personal finance manager — budgets, visual analytics, real-time multi-device sync | Flutter · Dart · Provider · Supabase Auth and Realtime · PostgreSQL · SharedPreferences · Flutter Test | [Code](https://github.com/katosamuelraymond/Fintrack) |
+| **Hermus Global Hauls** | Logistics & haulage mobile app — shipment tracking, booking, delivery management | Flutter · Dart · Flutter Test | [Code](https://github.com/katosamuelraymond/Hermus-Global-Hauls) |
+| **Savings SACCO** | SACCO platform — member registration, savings, loans, repayment schedules, automated statements | PHP · Laravel · MySQL · Sanctum · Axios · Laravel Mix · Dompdf · PHPUnit | [Code](https://github.com/katosamuelraymond/savings-sacco) |
+| **Capital Investment Club** | Financial management system for investment clubs — contributions, dividends, reporting | PHP · Laravel · Blade · MySQL · Spatie Permissions · Axios · Vite · PHPUnit | [Code](https://github.com/katosamuelraymond/saving-sacco) |
+| **Zila Insurance** | Corporate CMS — non-technical staff manage pages/articles independently, SPA experience | PHP · Laravel · React · Inertia.js · Tailwind CSS · Vite · Laravel Breeze · Sanctum · Ziggy · PHPUnit | [Live](https://zimltd.com/) <sub>(private repo)</sub> |
+| **E-Learning Platform** | LMS — course creation, online exams, assignment submission, performance tracking | PHP · Laravel · MySQL · Alpine.js · Axios · Vite · Dompdf · PHPUnit | [Code](https://github.com/katosamuelraymond/elearning-platform) |
+| **Desishub Candidate Platform** | Candidate management platform tracking applicants through the hiring pipeline | PHP · Laravel · Blade · MySQL · Tailwind CSS · Axios · Vite · PHPUnit | [Code](https://github.com/katosamuelraymond/Desishub-Candidate-Platform) |
+| **E-Commerce Platform** | Product listings, cart, wishlist, and full admin inventory | PHP · Laravel · JavaScript · Tailwind CSS · Axios · Vite · MySQL · PHPUnit | [Code](https://github.com/katosamuelraymond/e-commerce) |
 
 <br/>
 
